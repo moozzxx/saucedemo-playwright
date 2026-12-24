@@ -24,3 +24,16 @@
 1. Install dependencies:
    ```bash
    npm install
+   ```
+2. Install Playwright Chromium browser (for first-time setup):
+   ```bash
+   npx playwright install chromium
+   ```
+3. Run tests (headed mode):
+   ```bash
+   npx playwright test --project=chromium --headed
+   ```
+4. View HTML Report:
+   ```bash
+   npx playwright show-report
+   ```
